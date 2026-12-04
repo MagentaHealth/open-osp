@@ -43,7 +43,7 @@ services:
         - back-tier
       environment:
         TZ: America/Vancouver
-        CATALINA_OPTS: -Djava.awt.headless=true --add-opens java.base/java.net=ALL-UNNAMED
+        CATALINA_OPTS: -Djava.awt.headless=true --add-opens java.base/java.net=ALL-UNNAMED -XX:-UseBASE64Intrinsics
         JAVA_OPTS: -Dlog4j2.formatMsgNoLookups=true -Xmx2G -Xms2G -Dorg.apache.el.parser.COERCE_TO_ZERO=true
       deploy:
         resources:
